@@ -872,14 +872,19 @@ async function makeCoverBlob(withStamp){
   g.fillStyle='rgba(235,203,142,.7)';
   g.font='28px "PingFang SC","Microsoft YaHei",sans-serif';
   g.fillText('平台压缩会永久损坏内嵌数据',540,1440);
-  if(withStamp){
+   if(withStamp){
     g.fillStyle='rgba(235,203,142,.9)';
     g.font='600 27px ui-monospace,Menlo,monospace';
     g.fillText('封装时间 '+readStamp(),540,1536);
   }
+  /* ★ 网址行：把这里的地址换成你这个页面的实际网址 */
+  g.fillStyle='rgba(201,168,106,.95)';
+  g.font='600 30px ui-monospace,Menlo,monospace';
+  g.fillText('解锁地址 https://fghdz.github.io/FireflyVault/',540,withStamp?1584:1548);
   g.fillStyle='rgba(255,255,255,.32)';
   g.font='22px ui-monospace,Menlo,monospace';
-  g.fillText('LYV1 · CARRIER · AES-256-GCM',540,withStamp?1592:1572);
+  g.fillText('LYV1 · CARRIER · AES-256-GCM',540,withStamp?1636:1600);
+
   return new Promise(function(res){
     cv.toBlob(function(b){res(b)},'image/jpeg',.88)});
 }
