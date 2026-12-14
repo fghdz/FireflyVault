@@ -6,6 +6,8 @@
  
 -注意，该项目由GLM 5.4协助制作
 
+可以在：https://fghdz.github.io/FireflyVault/  体验
+
 **在线使用：<替换成你的 Pages 地址>**
 
 ## 它做两件事
